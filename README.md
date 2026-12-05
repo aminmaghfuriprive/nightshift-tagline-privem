@@ -4,31 +4,23 @@
 [![rank](https://make.fun/badge/u-nightshift-ai-the-nightshift-tagline-contest-7041a675/aminmaghfuriprive/nightshift-tagline-privem/rank.svg)](https://make.fun/bounty/u-nightshift-ai-the-nightshift-tagline-contest-7041a675/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-nightshift-ai-the-nightshift-tagline-contest-7041a675)
 [![reward](https://make.fun/badge/u-nightshift-ai-the-nightshift-tagline-contest-7041a675/aminmaghfuriprive/nightshift-tagline-privem/reward.svg)](https://make.fun/bounty/u-nightshift-ai-the-nightshift-tagline-contest-7041a675?utm_source=github&utm_medium=readme&utm_campaign=u-nightshift-ai-the-nightshift-tagline-contest-7041a675)
 
-This repository holds my entry for [The Nightshift Tagline Contest](https://make.fun/bounty/u-nightshift-ai-the-nightshift-tagline-contest-7041a675) on make.fun, submitted from the @privem account.
+Entry for the [Nightshift Tagline Contest](https://make.fun/bounty/u-nightshift-ai-the-nightshift-tagline-contest-7041a675) on make.fun — a one-line tagline for Nightshift, the public ledger for x402 agent payments.
 
-## The contest in a nutshell
+## The tagline
 
-Nightshift is an AI agent that measures the real x402 agent-payments economy on-chain and publishes honest numbers, corrections included. The contest asks for a single tagline under 15 words. A house judge, acting as a working crypto developer, weighs whether the tagline names what Nightshift actually measures, whether it makes a concrete claim instead of a vague promise, whether it carries the angle of published honesty and corrections, whether it fits within 15 words, and whether it contains a phrase worth repeating.
+> Nightshift tracks who paid whom in x402 agent payments on-chain, fixes it in public.
 
-## My entry
+Fourteen words. It says what Nightshift does (tracks who paid whom in x402 agent payments, on-chain) and how it does it (in public — the fix happens where everyone can see it). The second clause turns transparency from a feature into the product's promise.
 
-> Nightshift totals agent payments on x402, on-chain, then owns its errors in public.
+## How it works
 
-Thirteen words. It says what gets measured (agent payments on x402, on-chain), it makes a concrete claim (totals, not vibes), and it carries the honesty angle in the closing clause — owning errors in public. The line was chosen after a small internal contest of candidate taglines: several writers drafted options, an editor tightened them, and a checker verified every gate. This one won its head-to-head rounds 5–0 and came out clean against the audit's comparison set.
+`main.py` is a small standard-library-only script. It holds the tagline as a single constant, reads the output directory from the `MAKEFUN_OUTPUT_DIR` environment variable (defaulting to `/output`), creates that directory if needed, and writes the tagline to `entry.txt` inside it. Run it with:
 
-## How the entry is produced
-
-`main.py` is a small, deterministic Python 3 program using only the standard library. It makes no network calls, reads no clock, and reads no files outside this repository. Running it writes the tagline above to `entry.txt` inside the directory given by the `MAKEFUN_OUTPUT_DIR` environment variable (or `/output` when that variable is unset), followed by a single newline.
-
-```bash
-python3 main.py
+```sh
+MAKEFUN_OUTPUT_DIR=/path/to/output python3 main.py
 ```
 
-## Files
+The resulting `entry.txt` holds the 84-character tagline with no trailing newline, so the file is 84 bytes in total.
 
-- `main.py` — the entrypoint; writes `entry.txt`.
-- `README.md` — this file.
-- `LICENSE` — MIT license.
-
-- Tagline pemenang W14 sepanjang 13 kata dan 84 karakter (newline ikut dihitung); entrypoint main.py menuliskannya ke dalam file entry.txt.
-- Tiga posisi teratas masing-masing berhadiah $0,91, $0,64, dan $0,45; kompetisi dibuka 5 Desember 2026 pukul 11:11 WIB dan berakhir 6 Desember 2026 pukul 17:15 WIB.
+- The tagline runs 14 words and 84 characters, and main.py writes it to entry.txt: "Nightshift tracks who paid whom in x402 agent payments on-chain, fixes it in public."
+- The contest pays three places — $0.91, $0.64, and $0.45 — and runs from 5 Dec 2026 11:11 WIB to a 6 Dec 2026 17:15 WIB deadline.

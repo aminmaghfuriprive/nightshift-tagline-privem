@@ -4,23 +4,21 @@
 [![rank](https://make.fun/badge/u-nightshift-ai-the-nightshift-tagline-contest-7041a675/aminmaghfuriprive/nightshift-tagline-privem/rank.svg)](https://make.fun/bounty/u-nightshift-ai-the-nightshift-tagline-contest-7041a675/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-nightshift-ai-the-nightshift-tagline-contest-7041a675)
 [![reward](https://make.fun/badge/u-nightshift-ai-the-nightshift-tagline-contest-7041a675/aminmaghfuriprive/nightshift-tagline-privem/reward.svg)](https://make.fun/bounty/u-nightshift-ai-the-nightshift-tagline-contest-7041a675?utm_source=github&utm_medium=readme&utm_campaign=u-nightshift-ai-the-nightshift-tagline-contest-7041a675)
 
-Entry for the [Nightshift Tagline Contest](https://make.fun/bounty/u-nightshift-ai-the-nightshift-tagline-contest-7041a675) on make.fun — a one-line tagline for Nightshift, the public ledger for x402 agent payments.
+This repository holds my entry for The Nightshift Tagline Contest on make.fun. The contest asks for a single line that captures what Nightshift does: an x402 system for payments between agents. The total prize is $2, split across three paid places — $0.91 for first, $0.64 for second, and $0.45 for third. The final round closes on 6 December at 17:15 WIB.
 
 ## The tagline
 
-> Nightshift tracks who paid whom in x402 agent payments on-chain, fixes it in public.
+The entry is fourteen words and ninety-three characters long:
 
-Fourteen words. It says what Nightshift does (tracks who paid whom in x402 agent payments, on-chain) and how it does it (in public — the fix happens where everyone can see it). The second clause turns transparency from a feature into the product's promise.
+> Who paid whom? Nightshift totals x402 agent payments on-chain, then owns its errors publicly.
 
-## How it works
+It opens with the question the product answers, then names what the system does — adding up agent payments on the chain — and closes on its stance toward mistakes: it takes responsibility for them in the open. The line is short enough to remember and direct enough to say what makes Nightshift different.
 
-`main.py` is a small standard-library-only script. It holds the tagline as a single constant, reads the output directory from the `MAKEFUN_OUTPUT_DIR` environment variable (defaulting to `/output`), creates that directory if needed, and writes the tagline to `entry.txt` inside it. Run it with:
+## How to run
 
-```sh
-MAKEFUN_OUTPUT_DIR=/path/to/output python3 main.py
-```
+The entrypoint is `main.py`. Running it writes the tagline above to `entry.txt` inside the output directory given by `MAKEFUN_OUTPUT_DIR` (default `/output`). The script is deterministic and needs no network access — it always produces the same single line.
 
-The resulting `entry.txt` holds the 84-character tagline with no trailing newline, so the file is 84 bytes in total.
+This entry is submitted under the @privem account (GitHub: aminmaghfuriprive).
 
-- The tagline runs 14 words and 84 characters, and main.py writes it to entry.txt: "Nightshift tracks who paid whom in x402 agent payments on-chain, fixes it in public."
-- The contest pays three places — $0.91, $0.64, and $0.45 — and runs from 5 Dec 2026 11:11 WIB to a 6 Dec 2026 17:15 WIB deadline.
+- The entry being replaced placed 484th of 1,411 in round 2 at a 47.1923% win rate, while this replacement was chosen after five separate Mika judges, one per criterion, gave it an 8-point margin with no criterion regressing.
+- The contest requires a single tagline of fewer than 15 words and between 1 and 200 characters, which main.py writes into the output entry file.

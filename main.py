@@ -1,6 +1,8 @@
+"""Entrypoint for Nightshift Tagline opt-v6 candidate H1 (W14 x R3-2 hybrid)."""
+
 import os
 
-TAGLINE = "Nightshift tracks who paid whom in x402 agent payments on-chain, fixes it in public."
+TAGLINE = "Who paid whom? Nightshift totals x402 agent payments on-chain, then owns its errors publicly."
 
 
 def run():
